@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Moin Vahora — Creative Lead, Video and Brand Storytelling">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070d10">
+        <animate attributeName="stop-color" values="#070d10;#0b1c22;#070d10" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#0e2a30">
+        <animate attributeName="stop-color" values="#0e2a30;#123a3a;#0e2a30" dur="9s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#1a2b1e">
+        <animate attributeName="stop-color" values="#1a2b1e;#2b2413;#1a2b1e" dur="9s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#85ced1"/>
+      <stop offset="1" stop-color="#e8c476"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <circle cx="1020" cy="40" r="150" fill="#85ced1" opacity="0.14">
+    <animate attributeName="cy" values="40;85;40" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="r" values="150;175;150" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="285" r="120" fill="#e8c476" opacity="0.12">
+    <animate attributeName="cy" values="285;240;285" dur="13s" repeatCount="indefinite"/>
+  </circle>
+  <g fill="none" stroke="#85ced1" stroke-opacity="0.28">
+    <circle cx="1035" cy="150" r="86">
+      <animate attributeName="r" values="86;98;86" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1035" cy="150" r="58"/>
+    <circle cx="1035" cy="150" r="30"/>
+  </g>
+  <text x="64" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#85ced1">AHMEDABAD → AUSTRALIA</text>
+  <text x="60" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="bold" fill="#f2f6f7">Moin Vahora</text>
+  <rect x="64" y="192" width="340" height="5" rx="2.5" fill="url(#accent)">
+    <animate attributeName="width" values="340;470;340" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="64" y="240" font-family="Verdana, Geneva, sans-serif" font-size="29" fill="#cfe3e6">Creative Lead — Video &amp; Brand Storytelling</text>
+  <text x="64" y="276" font-family="Verdana, Geneva, sans-serif" font-size="21" fill="#a9bcc2">He doesn't specialise. That's the point.</text>
+</svg>
