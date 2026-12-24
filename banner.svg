@@ -31,7 +31,7 @@
     <circle cx="1035" cy="150" r="58"/>
     <circle cx="1035" cy="150" r="30"/>
   </g>
-  <text x="64" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#85ced1">AHMEDABAD → AUSTRALIA</text>
+  <text x="64" y="86" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="6" fill="#85ced1">BASED IN INDIA · AUSTRALIA CLIENTS</text>
   <text x="60" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="bold" fill="#f2f6f7">Moin Vahora</text>
   <rect x="64" y="192" width="340" height="5" rx="2.5" fill="url(#accent)">
     <animate attributeName="width" values="340;470;340" dur="8s" repeatCount="indefinite"/>
