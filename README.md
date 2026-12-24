@@ -29,14 +29,20 @@ He doesn't specialise. That's the point.
 💼 LinkedIn: https://www.linkedin.com/in/moin-vahora-2ba727120/
 📸 Instagram: https://www.instagram.com/moin_2896/
 🏢 Rayah Media: https://rayahmedia.co.in/ · https://www.instagram.com/rayah_media/
+🎬 IMDb: https://www.imdb.com/name/nm11477653/
+👍 Facebook: https://www.facebook.com/MoinVahora2224
+✉️ vahoramoin2896@gmail.com
+
+**By the numbers:** 300+ Mantra group video posts since Jun 2024 · 100+ Aussizz + Konze video posts · 65 projects across 12 kinds of work · 5 LinkedIn recommendations
 
 ---
 
 ## The job
 
-- **Mantra Softech** — Creative Associate (Jun 2024–present). Product films, launches and SaaS storytelling for biometric and identity platforms, including Mitrac C7 and MFS210.
-- **Aussizz Group → Konze India** — Education and Immigration brand content (Feb 2021–May 2024; transferred after a company split).
-- **GTPL Hathway & Gujarat Samachar** — broadcast and news-desk editing against the clock (2016–2021).
+- **Mantra Softech** — Creative Associate (Assistant Creative Lead) & team lead (Jun 2024–present). 300+ video posts across Mantra group pages (Mantra Softech, MIKSHI AI, Mewurk, Zyris AI, Mefron, Mxface, Moreze); 252-creative system across 41 products; product films including Mitrac C7, MFS210, MACTRA, MOXA1E and Bionic FP6. Sectors: identity & biometrics, government, banking, enterprise, retail & hospitality, healthcare, education, manufacturing, transport, defence, maritime, HR and AI.
+- **Aussizz Group → Konze India** — Senior Video Editor (Feb 2021–May 2024; transferred after a company split). Education and Immigration brand content, 100+ video posts combined — KONDESK, KONSIGN, SearchMyANZSCO, ICEF, INBL.
+- **GTPL Hathway** (Jan 2019–Jan 2021) — broadcast news editing; films for government project schemes.
+- **Gujarat Samachar** (Aug 2016–Jan 2019) — programmes, promos and anchor-based content across entertainment, politics and sports.
 
 ## Beyond the job
 
@@ -47,7 +53,11 @@ Freelance since 2017 · 400+ projects · 3 brands built from scratch: **Victory 
 - **The Mr. D Show Season 2** — Chief Editor, all 30 episodes (ShemarooMe). Credited editor on IMDb.
 - **Gujarat Tourism** — Gujarat Ki Kahaniya, AIIM, Madhavpur Melo, Vibrant Gujarat; Ekta Nagar (Narmada) film for the Ministry of Tourism.
 - **Hellaro** — National Award-winning Gujarati film, documentary.
-- **Australia brands & events** — Rangtaali posters/reels for 3 years, GROSCO, FTS Visa Services (Sydney), Malabar Gold & Diamonds (Australia), BMW launch campaign films.
+- **Australia brands & events** — Rangtaali posters/reels for 3 years, GROSCO, FTS Visa Services (Sydney), Malabar Gold & Diamonds (Australia), AM Advisory, 1SELL.
+- **Automotive** — BMW launch films (iX, BMW × Iktara), Mercedes-Benz client review film, Honda Jazz Handbrake ad film; Oreva and Vilasa Ambrosia brand films.
+- **Sport & big events** — ICC Men's T20 World Cup Final 2026 coverage, Global Fintech Fest, INBL, ICEF.
+- **Stage & artists** — The Bulleh Shah Project, Ishq Sufiyana (Laksh Maheshwari), Daastaan-e-Ghori (Lead Director & Editor), Abhishek Shah Casting workshop films end to end; reels for Aishwarya Majmudar, Ishani Dave, Aaditya Gadhvi, Santvani Trivedi and Geetaben Rabari.
+- **Series** — Safar: A Poetic Journey; Youforia, a 19-part cinematic Bhagavad Gita series.
 
 ## Featured case studies
 
@@ -62,10 +72,14 @@ Freelance since 2017 · 400+ projects · 3 brands built from scratch: **Victory 
 
 ## What I do
 
-Brand building from scratch · Video & brand storytelling · Motion graphics · Social media content systems · Live-event and concert films · Content writing
+Creative direction · Brand building from scratch · Video & brand storytelling · Cinematography · Motion graphics · Event coverage · Photography & social content systems · Live-event and concert films · Content writing (4 years)
 
-**Tools:** Premiere Pro · After Effects · Photoshop · Illustrator · Canva
+**Tools:** Premiere Pro · After Effects · Final Cut Pro · Photoshop · Illustrator · Canva · DSLR camera · AI workflows (Runway, Flow, Higgsfield, ElevenLabs)
 
-**Languages:** English · Hindi · Gujarati
+**Languages:** English · Hindi · Gujarati · Urdu
+
+**Education:** Diploma in Civil Engineering
+
+**Recommendations:** 5 on LinkedIn — including Palak Shah (Co-Founder & CEO, KONZE) and Gaurang Upadhyay (VP Growth, HoduSoft).
 
 > He listens first, frames second and cuts last. What he cares about is what the audience feels after the screen goes dark.
