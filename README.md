@@ -1,10 +1,29 @@
-# Moin Vahora
+<p align="center">
+  <img src="banner.svg" alt="Moin Vahora — Creative Lead, Video and Brand Storytelling" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://vahoramoin2896-cloud.github.io/moinvahora-portfolio/"><img src="https://img.shields.io/badge/▶_Dynamic_Portfolio-Live-85ced1?style=for-the-badge&labelColor=0b1c22" alt="Dynamic portfolio, live"></a>
+  <a href="https://moinvahora.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-moinvahora.vercel.app-e8c476?style=for-the-badge&labelColor=0b1c22" alt="Portfolio website"></a>
+  <a href="https://www.linkedin.com/in/moin-vahora-2ba727120/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&labelColor=0b1c22" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/moin_2896/"><img src="https://img.shields.io/badge/Instagram-@moin__2896-d62976?style=for-the-badge&labelColor=0b1c22" alt="Instagram"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/10%2B_years-85ced1?style=flat-square&labelColor=0b1c22" alt="10+ years">
+  <img src="https://img.shields.io/badge/400%2B_freelance_projects-85ced1?style=flat-square&labelColor=0b1c22" alt="400+ freelance projects">
+  <img src="https://img.shields.io/badge/3_brands_built_from_scratch-e8c476?style=flat-square&labelColor=0b1c22" alt="3 brands built from scratch">
+  <img src="https://img.shields.io/badge/IMDb-credited_editor-e8c476?style=flat-square&labelColor=0b1c22" alt="IMDb credited editor">
+  <img src="https://img.shields.io/badge/Ahmedabad_→_Australia-85ced1?style=flat-square&labelColor=0b1c22" alt="Ahmedabad to Australia">
+</p>
 
 **Creative Lead — Video & Brand Storytelling | Ahmedabad, India**
 
 He doesn't specialise. That's the point.
 
 10+ years across broadcast, tech, Education and Immigration, tourism, film and live events — concept, direction, camera, edit, brand and social. One discipline: make it land.
+
+> ▶ **[Open the dynamic portfolio](https://vahoramoin2896-cloud.github.io/moinvahora-portfolio/)** — animated hero, filterable work, case-study systems and the two-track journey. GitHub READMEs are text by design; the website is where it moves.
 
 🌐 Portfolio: https://moinvahora.vercel.app/
 💼 LinkedIn: https://www.linkedin.com/in/moin-vahora-2ba727120/
