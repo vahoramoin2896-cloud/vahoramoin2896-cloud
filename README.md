@@ -30,6 +30,17 @@ Freelance since 2017 · 400+ projects · 3 brands built from scratch: **Victory 
 - **Hellaro** — National Award-winning Gujarati film, documentary.
 - **Australia brands & events** — Rangtaali posters/reels for 3 years, GROSCO, FTS Visa Services (Sydney), Malabar Gold & Diamonds (Australia), BMW launch campaign films.
 
+## Featured case studies
+
+| System | What it proves |
+|---|---|
+| [Mantra — 252-Creative System](https://github.com/vahoramoin2896-cloud/mantra-252-creative-system) | Product × industry content at scale, exact product, layered editable files |
+| [Arham Gifting — Brand Content System](https://github.com/vahoramoin2896-cloud/arham-gifting-content-system) | A premium brand built from scratch, 90-day engine, 710 catalog creatives |
+| [Rayah Media — 16-Sector Series](https://github.com/vahoramoin2896-cloud/rayah-media-sector-series) | One agency, 16 industries, 16 visual languages |
+| [Rangtaali & Australia Brands](https://github.com/vahoramoin2896-cloud/rangtaali-australia-events) | Diaspora brands and events, Ahmedabad → Australia |
+| [Stage & Screen](https://github.com/vahoramoin2896-cloud/stage-and-screen) | Iktara, Rafinaama, The Mr. D Show, Hellaro — film and live events |
+| [Portfolio Website](https://github.com/vahoramoin2896-cloud/moinvahora-portfolio) | The code behind https://moinvahora.vercel.app/ |
+
 ## What I do
 
 Brand building from scratch · Video & brand storytelling · Motion graphics · Social media content systems · Live-event and concert films · Content writing
