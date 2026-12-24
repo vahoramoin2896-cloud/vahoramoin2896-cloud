@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/400%2B_freelance_projects-85ced1?style=flat-square&labelColor=0b1c22" alt="400+ freelance projects">
   <img src="https://img.shields.io/badge/3_brands_built_from_scratch-e8c476?style=flat-square&labelColor=0b1c22" alt="3 brands built from scratch">
   <img src="https://img.shields.io/badge/IMDb-credited_editor-e8c476?style=flat-square&labelColor=0b1c22" alt="IMDb credited editor">
-  <img src="https://img.shields.io/badge/Ahmedabad_→_Australia-85ced1?style=flat-square&labelColor=0b1c22" alt="Ahmedabad to Australia">
+  <img src="https://img.shields.io/badge/Based_in_India_·_Australia_clients-85ced1?style=flat-square&labelColor=0b1c22" alt="Based in India, working with Australia clients">
 </p>
 
 **Creative Lead — Video & Brand Storytelling | Ahmedabad, India**
@@ -66,7 +66,7 @@ Freelance since 2017 · 400+ projects · 3 brands built from scratch: **Victory 
 | [Mantra — 252-Creative System](https://github.com/vahoramoin2896-cloud/mantra-252-creative-system) | Product × industry content at scale, exact product, layered editable files |
 | [Arham Gifting — Brand Content System](https://github.com/vahoramoin2896-cloud/arham-gifting-content-system) | A premium brand built from scratch, 90-day engine, 710 catalog creatives |
 | [Rayah Media — 16-Sector Series](https://github.com/vahoramoin2896-cloud/rayah-media-sector-series) | One agency, 16 industries, 16 visual languages |
-| [Rangtaali & Australia Brands](https://github.com/vahoramoin2896-cloud/rangtaali-australia-events) | Diaspora brands and events, Ahmedabad → Australia |
+| [Rangtaali & Australia Brands](https://github.com/vahoramoin2896-cloud/rangtaali-australia-events) | Brands and events for Australia clients, made from India |
 | [Stage & Screen](https://github.com/vahoramoin2896-cloud/stage-and-screen) | Iktara, Rafinaama, The Mr. D Show, Hellaro — film and live events |
 | [Portfolio Website](https://github.com/vahoramoin2896-cloud/moinvahora-portfolio) | The code behind https://moinvahora.vercel.app/ |
 
